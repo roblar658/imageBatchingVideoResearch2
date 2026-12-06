@@ -4,6 +4,11 @@ Frittstående Python-program, TCP-strømmekodek og eksperimentpakke som kombiner
 
 Programmet har et to-fase **Tkinter GUI** med ekte lokal TCP-strømming (`127.0.0.1`) og en interaktiv **quadtree-spoler (scrubber)** etter fullført kjøring — inkludert **synkronisert 4-bilders spoling (`8 / 16 / 32 / 64` bit samtidig)** og live **`QT vs Flat`** TCP-sammenligning.
 
+## bilder
+
+<img width="959" height="561" alt="image" src="https://github.com/user-attachments/assets/bc9e6e74-5d0c-4176-9392-751a105410a3" />
+<img width="959" height="554" alt="image" src="https://github.com/user-attachments/assets/d8022526-8d0f-4de8-9269-d0bfe2475b9a" />
+
 ---
 
 ## Hovedfunn (236 live TCP-kjøringer, 0 CRC32-feil)
